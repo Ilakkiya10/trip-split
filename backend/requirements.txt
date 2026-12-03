@@ -1,0 +1,13 @@
+# Runtime (pinned to the versions this project was built and tested with)
+Django==6.1.4
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+dj-database-url==3.1.2
+psycopg[binary]==3.3.9
+anthropic==2.16.0
+django-storages[boto3]==1.14.6
+boto3==1.44.18
+Pillow==13.0.0.post1
+gunicorn==27.0.1
+whitenoise==6.12.0
